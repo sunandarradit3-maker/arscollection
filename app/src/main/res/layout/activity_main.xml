@@ -1,0 +1,123 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101010"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DiTz Store"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:letterSpacing="0.12"
+            android:text="ULTIMATE PERFORMANCE  /  BUILD 0.1.0"
+            android:textColor="#E53935"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/gameStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="22dp"
+            android:paddingBottom="12dp"
+            android:text="Memeriksa Drag Bike 201m Sunmori..."
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/launchButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#D32F2F"
+            android:text="BUKA DRAG BIKE 201M"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="GARAGE / MOTOR SERIES"
+            android:textColor="#E53935"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#202020"
+            android:padding="16dp"
+            android:text="DS PANIGALE 1000\nSuperbike-inspired profile · 1000cc concept"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#202020"
+            android:padding="16dp"
+            android:text="DS PHANTOM 1000\nInline-four performance concept"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#202020"
+            android:padding="16dp"
+            android:text="DS HYPER H2\nHyperbike-inspired profile"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="EXHAUST STUDIO"
+            android:textColor="#E53935"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/importSoundButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PILIH FILE SUARA KNALPOT" />
+
+        <TextView
+            android:id="@+id/soundStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Belum ada file suara dipilih. Audio hanya dikelola di aplikasi ini dan tidak otomatis mengganti audio game."
+            android:textColor="#BDBDBD"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="18dp"
+            android:background="#202020"
+            android:padding="16dp"
+            android:text="INTEGRATION STATUS\nCompanion mode: game launcher + sound library reference + garage concept. Modifikasi aset game hanya dapat diaktifkan bila developer menyediakan jalur mod resmi/kompatibel. Tidak ada bypass anti-cheat atau injeksi kode. Online play tetap menggunakan game asli."
+            android:textColor="#BDBDBD"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>
